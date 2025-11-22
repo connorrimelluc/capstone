@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# SECRET FILES (never push)
+credentials_gmail*.json
+token_gmail*.json
+
+# Local logs
+click_log.csv
+
+# OS
+.DS_Store
